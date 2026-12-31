@@ -247,7 +247,7 @@ Forecasts are experimental and should not be treated as guaranteed financial out
 
 ## Author
 
-**Ankit Kashyap**
+**Ankit Kumar**
 
 AI / Machine Learning | Python | PyTorch | FastAPI | PostgreSQL
 
