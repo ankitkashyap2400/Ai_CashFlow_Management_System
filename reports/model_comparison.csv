@@ -1,0 +1,13 @@
+model,target,MAE,RMSE,R2
+Random Forest,cash_inflow,6452.72,8365.3,0.4167
+XGBoost,cash_inflow,6625.0,8632.85,0.3788
+LSTM,cash_inflow,7271.86,9228.62,0.2901
+GRU,cash_inflow,8558.34,10637.79,0.0568
+Random Forest,cash_outflow,5503.42,9966.14,0.3921
+GRU,cash_outflow,5876.92,8323.77,0.576
+LSTM,cash_outflow,5939.96,8668.68,0.5401
+XGBoost,cash_outflow,5996.78,10192.05,0.3643
+GRU,net_cashflow,8643.93,10781.33,0.5787
+LSTM,net_cashflow,9076.95,11405.31,0.5285
+XGBoost,net_cashflow,9413.02,12897.92,0.3971
+Random Forest,net_cashflow,9453.38,12634.63,0.4214

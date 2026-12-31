@@ -1,0 +1,7 @@
+
+date,type,category,amount,payment_method
+2026-12-01,Income,Sales,50000,Bank Transfer
+2026-12-01,Expense,Rent,25000,Bank Transfer
+2026-12-02,Income,Services,15000,UPI
+2026-12-02,Expense,Marketing,5000,UPI
+2026-12-03,Expense,Utilities,2500,Cash

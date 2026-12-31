@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+python-multipart
+pydantic
+python-dotenv
+streamlit
+torch
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
